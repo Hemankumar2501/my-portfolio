@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hemankumar C — AI & Data Science Engineer</title>
+  <meta name="description" content="Portfolio of Hemankumar C — an emerging AI & Data Science professional specializing in Python, Machine Learning, Deep Learning, and Cloud Computing.">
+  <meta name="keywords" content="Hemankumar, AI Engineer, Data Science, Machine Learning, Python, Portfolio">
+  <meta name="author" content="Hemankumar C">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Raleway:wght@200;300;400;500;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Film Grain Overlay -->
+  <div class="grain"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Side Navigation -->
+  <nav class="side-nav" id="sideNav">
+    <a href="#hero" class="nav-dot active" data-section="hero" data-label="Home">
+      <span class="nav-label">Home</span>
+    </a>
+    <a href="#about" class="nav-dot" data-section="about" data-label="About">
+      <span class="nav-label">About</span>
+    </a>
+    <a href="#skills" class="nav-dot" data-section="skills" data-label="Skills">
+      <span class="nav-label">Skills</span>
+    </a>
+    <a href="#projects" class="nav-dot" data-section="projects" data-label="Projects">
+      <span class="nav-label">Projects</span>
+    </a>
+    <a href="#challenges" class="nav-dot" data-section="challenges" data-label="Challenges">
+      <span class="nav-label">Challenges</span>
+    </a>
+    <a href="#competitive" class="nav-dot" data-section="competitive" data-label="CP">
+      <span class="nav-label">CP</span>
+    </a>
+    <a href="#experience" class="nav-dot" data-section="experience" data-label="Experience">
+      <span class="nav-label">Experience</span>
+    </a>
+    <a href="#contact" class="nav-dot" data-section="contact" data-label="Contact">
+      <span class="nav-label">Contact</span>
+    </a>
+  </nav>
+
+  <!-- Floating Top Nav (appears on scroll) -->
+  <div class="float-nav" id="floatNav">
+    <span class="float-nav-name">HC</span>
+    <div class="float-nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#challenges">Challenges</a>
+      <a href="#competitive">CP</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-title" id="heroTitle"></h1>
+      <div class="hero-role" id="heroRole">
+        <span class="role-text"></span>
+        <span class="role-cursor">|</span>
+      </div>
+      <p class="hero-tagline">
+        <em>"Curious mind. Analytical heart. Tech-driven soul."</em>
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="hero-cta" id="heroCta">
+          <span>Explore My Work</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+          </svg>
+        </a>
+        <a href="Hemankumar_Resume.pdf" download="Hemankumar_Resume.pdf" class="hero-cta hero-cta-outline" id="heroResume">
+          <span>Download Resume</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT SECTION ==================== -->
+  <section class="section about" id="about">
+    <div class="section-inner">
+      <div class="section-number">01</div>
+      <div class="section-header">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">About <em>Me</em></h2>
+      </div>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-intro">
+            I'm an emerging <strong>AI and Data Science professional</strong> who thrives on turning data into discoveries. With a solid foundation in Python, machine learning, and data analysis, I don't just look at numbers — I search for stories, trends, and solutions hidden within.
+          </p>
+          <p class="about-body">
+            Currently in my 3rd year pursuing <strong>BTech in AI & Data Science</strong> at Tagore Engineering College, Chennai. Fueled by a passion for innovation and continuous learning, I'm ready to bring a fresh, creative edge to forward-thinking teams and projects.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-label">Major Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS SECTION ==================== -->
+  <section class="section skills" id="skills">
+    <div class="section-inner">
+      <div class="section-number">02</div>
+      <div class="section-header">
+        <span class="section-label">My Arsenal</span>
+        <h2 class="section-title">Skills <em>Architecture</em></h2>
+      </div>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line"></div>
+      </div>
+      <div class="skills-constellation">
+        <canvas id="skillsCanvas"></canvas>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-cat-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="skill-cat-title">Programming</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5">
+              <circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+            </svg>
+          </div>
+          <h3 class="skill-cat-title">AI / ML</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">Deep Learning</span>
+            <span class="skill-tag">AI</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+          </div>
+          <h3 class="skill-cat-title">Tools & Platforms</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Excel</span>
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Data Analysis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS SECTION ==================== -->
+  <section class="section projects" id="projects">
+    <div class="section-inner">
+      <div class="section-number">03</div>
+      <div class="section-header">
+        <span class="section-label">Selected Work</span>
+        <h2 class="section-title">Featured <em>Projects</em></h2>
+      </div>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line"></div>
+      </div>
+
+      <div class="projects-list">
+        <!-- Project 1 -->
+        <div class="project-card" id="project1">
+          <div class="project-card-inner">
+            <div class="project-accent"></div>
+            <div class="project-number">01</div>
+            <div class="project-content">
+              <span class="project-category">AI / ML</span>
+              <h3 class="project-title">AI-Enhanced Career Guidance System</h3>
+              <p class="project-subtitle">Personalized Pathway Planning</p>
+              <p class="project-description">
+                Designed and developed an intelligent career planning platform leveraging AI/ML algorithms to deliver personalized career pathways based on individual skills, goals, and market trends. Integrated data-driven insights and real-time recommendations to empower smarter career decisions at scale.
+              </p>
+              <div class="project-tech">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Machine Learning</span>
+                <span class="tech-chip">AI Algorithms</span>
+                <span class="tech-chip">Data Analysis</span>
+              </div>
+            </div>
+            <div class="project-visual">
+              <div class="project-visual-inner">
+                <svg viewBox="0 0 200 200" class="project-svg">
+                  <defs>
+                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.3" />
+                      <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0.05" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="100" cy="100" r="80" fill="none" stroke="url(#grad1)" stroke-width="0.5"/>
+                  <circle cx="100" cy="100" r="60" fill="none" stroke="rgba(212,175,55,0.2)" stroke-width="0.5"/>
+                  <circle cx="100" cy="100" r="40" fill="none" stroke="rgba(212,175,55,0.15)" stroke-width="0.5"/>
+                  <circle cx="100" cy="40" r="4" fill="#d4af37" opacity="0.8"/>
+                  <circle cx="160" cy="100" r="3" fill="#d4af37" opacity="0.6"/>
+                  <circle cx="100" cy="160" r="3" fill="#d4af37" opacity="0.5"/>
+                  <circle cx="55" cy="65" r="2.5" fill="#d4af37" opacity="0.7"/>
+                  <circle cx="140" cy="145" r="2" fill="#d4af37" opacity="0.4"/>
+                  <line x1="100" y1="40" x2="160" y2="100" stroke="rgba(212,175,55,0.15)" stroke-width="0.5"/>
+                  <line x1="160" y1="100" x2="100" y2="160" stroke="rgba(212,175,55,0.15)" stroke-width="0.5"/>
+                  <line x1="55" y1="65" x2="100" y2="40" stroke="rgba(212,175,55,0.15)" stroke-width="0.5"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" id="project2">
+          <div class="project-card-inner">
+            <div class="project-accent"></div>
+            <div class="project-number">02</div>
+            <div class="project-content">
+              <span class="project-category">Cloud / Data</span>
+              <h3 class="project-title">CinemaPulse</h3>
+              <p class="project-subtitle">Real-Time Customer Feedback Analysis Powered by AWS</p>
+              <p class="project-description">
+                Engineered a real-time sentiment analysis platform using AWS services to capture, process, and analyze customer feedback from multiple channels. Built scalable data pipelines for continuous feedback ingestion and sentiment scoring.
+              </p>
+              <div class="project-tech">
+                <span class="tech-chip">AWS</span>
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Sentiment Analysis</span>
+                <span class="tech-chip">Real-Time Processing</span>
+              </div>
+            </div>
+            <div class="project-visual">
+              <div class="project-visual-inner">
+                <svg viewBox="0 0 200 200" class="project-svg">
+                  <defs>
+                    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.4" />
+                      <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0.05" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="30" y="140" width="20" height="40" fill="rgba(212,175,55,0.2)" rx="2"/>
+                  <rect x="60" y="110" width="20" height="70" fill="rgba(212,175,55,0.3)" rx="2"/>
+                  <rect x="90" y="80" width="20" height="100" fill="rgba(212,175,55,0.4)" rx="2"/>
+                  <rect x="120" y="60" width="20" height="120" fill="rgba(212,175,55,0.5)" rx="2"/>
+                  <rect x="150" y="40" width="20" height="140" fill="rgba(212,175,55,0.6)" rx="2"/>
+                  <path d="M40 135 L70 105 L100 75 L130 55 L160 35" fill="none" stroke="#d4af37" stroke-width="1.5" opacity="0.8"/>
+                  <circle cx="40" cy="135" r="3" fill="#d4af37"/>
+                  <circle cx="70" cy="105" r="3" fill="#d4af37"/>
+                  <circle cx="100" cy="75" r="3" fill="#d4af37"/>
+                  <circle cx="130" cy="55" r="3" fill="#d4af37"/>
+                  <circle cx="160" cy="35" r="3" fill="#d4af37"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CODE CHALLENGES SECTION ==================== -->
+  <section class="section challenges" id="challenges">
+    <div class="section-inner">
+      <div class="section-number">04</div>
+      <div class="section-header">
+        <span class="section-label">Problem Solving</span>
+        <h2 class="section-title">Code <em>Challenges</em></h2>
+      </div>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line"></div>
+      </div>
+
+      <p class="challenges-intro">Sharpening my algorithmic thinking through competitive programming and coding challenges. Here are some highlights from my problem-solving journey.</p>
+
+      <div class="challenges-grid">
+        <!-- Challenge 1 -->
+        <div class="challenge-card">
+          <div class="challenge-terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">challenge_01.py</span>
+          </div>
+          <div class="challenge-body">
+            <span class="challenge-difficulty hard">Hard</span>
+            <h3 class="challenge-name">Neural Network from Scratch</h3>
+            <p class="challenge-desc">Built a multi-layer perceptron from scratch using only NumPy — forward propagation, backpropagation, and gradient descent without any ML framework.</p>
+            <div class="challenge-meta">
+              <div class="challenge-tags">
+                <span class="challenge-tag">Python</span>
+                <span class="challenge-tag">NumPy</span>
+                <span class="challenge-tag">Deep Learning</span>
+              </div>
+            </div>
+            <div class="challenge-code-preview">
+              <code><span class="code-keyword">def</span> <span class="code-func">forward</span>(self, X):</code>
+              <code>    self.z = np.dot(X, self.W) + self.b</code>
+              <code>    <span class="code-keyword">return</span> self.activate(self.z)</code>
+            </div>
+          </div>
+        </div>
+
+        <!-- Challenge 2 -->
+        <div class="challenge-card">
+          <div class="challenge-terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">challenge_02.py</span>
+          </div>
+          <div class="challenge-body">
+            <span class="challenge-difficulty medium">Medium</span>
+            <h3 class="challenge-name">Sentiment Analysis Pipeline</h3>
+            <p class="challenge-desc">Designed an end-to-end NLP pipeline for sentiment classification using tokenization, TF-IDF vectorization, and ensemble classifiers.</p>
+            <div class="challenge-meta">
+              <div class="challenge-tags">
+                <span class="challenge-tag">NLP</span>
+                <span class="challenge-tag">Scikit-learn</span>
+                <span class="challenge-tag">Python</span>
+              </div>
+            </div>
+            <div class="challenge-code-preview">
+              <code><span class="code-keyword">def</span> <span class="code-func">predict_sentiment</span>(text):</code>
+              <code>    vec = tfidf.transform([text])</code>
+              <code>    <span class="code-keyword">return</span> model.predict(vec)[0]</code>
+            </div>
+          </div>
+        </div>
+
+        <!-- Challenge 3 -->
+        <div class="challenge-card">
+          <div class="challenge-terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">challenge_03.sql</span>
+          </div>
+          <div class="challenge-body">
+            <span class="challenge-difficulty medium">Medium</span>
+            <h3 class="challenge-name">Complex SQL Data Analysis</h3>
+            <p class="challenge-desc">Solved advanced SQL challenges involving window functions, CTEs, and recursive queries for multi-dimensional data analysis.</p>
+            <div class="challenge-meta">
+              <div class="challenge-tags">
+                <span class="challenge-tag">SQL</span>
+                <span class="challenge-tag">Window Functions</span>
+                <span class="challenge-tag">CTEs</span>
+              </div>
+            </div>
+            <div class="challenge-code-preview">
+              <code><span class="code-keyword">WITH</span> ranked <span class="code-keyword">AS</span> (</code>
+              <code>  <span class="code-keyword">SELECT</span> *, ROW_NUMBER()</code>
+              <code>  <span class="code-keyword">OVER</span>(PARTITION <span class="code-keyword">BY</span> dept))</code>
+            </div>
+          </div>
+        </div>
+
+        <!-- Challenge 4 -->
+        <div class="challenge-card">
+          <div class="challenge-terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">challenge_04.py</span>
+          </div>
+          <div class="challenge-body">
+            <span class="challenge-difficulty hard">Hard</span>
+            <h3 class="challenge-name">Real-Time Data Streaming</h3>
+            <p class="challenge-desc">Implemented a real-time data ingestion pipeline using AWS Kinesis and Lambda for processing high-velocity event streams.</p>
+            <div class="challenge-meta">
+              <div class="challenge-tags">
+                <span class="challenge-tag">AWS</span>
+                <span class="challenge-tag">Lambda</span>
+                <span class="challenge-tag">Kinesis</span>
+              </div>
+            </div>
+            <div class="challenge-code-preview">
+              <code><span class="code-keyword">def</span> <span class="code-func">lambda_handler</span>(event, ctx):</code>
+              <code>    records = decode_stream(event)</code>
+              <code>    <span class="code-keyword">return</span> process_batch(records)</code>
+            </div>
+          </div>
+        </div>
+
+        <!-- Challenge 5 -->
+        <div class="challenge-card">
+          <div class="challenge-terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">challenge_05.py</span>
+          </div>
+          <div class="challenge-body">
+            <span class="challenge-difficulty easy">Easy</span>
+            <h3 class="challenge-name">Data Cleaning Automation</h3>
+            <p class="challenge-desc">Built a reusable Python utility for automated data cleaning — handling missing values, outlier detection, and type coercion with Pandas.</p>
+            <div class="challenge-meta">
+              <div class="challenge-tags">
+                <span class="challenge-tag">Pandas</span>
+                <span class="challenge-tag">Python</span>
+                <span class="challenge-tag">Automation</span>
+              </div>
+            </div>
+            <div class="challenge-code-preview">
+              <code><span class="code-keyword">def</span> <span class="code-func">auto_clean</span>(df):</code>
+              <code>    df = handle_missing(df)</code>
+              <code>    <span class="code-keyword">return</span> remove_outliers(df)</code>
+            </div>
+          </div>
+        </div>
+
+        <!-- Challenge 6 -->
+        <div class="challenge-card">
+          <div class="challenge-terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">challenge_06.py</span>
+          </div>
+          <div class="challenge-body">
+            <span class="challenge-difficulty medium">Medium</span>
+            <h3 class="challenge-name">Image Classification CNN</h3>
+            <p class="challenge-desc">Trained a convolutional neural network for multi-class image classification with data augmentation and transfer learning techniques.</p>
+            <div class="challenge-meta">
+              <div class="challenge-tags">
+                <span class="challenge-tag">TensorFlow</span>
+                <span class="challenge-tag">CNN</span>
+                <span class="challenge-tag">Deep Learning</span>
+              </div>
+            </div>
+            <div class="challenge-code-preview">
+              <code>model.add(Conv2D(32, (3,3)))</code>
+              <code>model.add(MaxPooling2D(2,2))</code>
+              <code>model.<span class="code-func">compile</span>(loss=<span class="code-str">'categorical'</span>)</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COMPETITIVE PROGRAMMING SECTION ==================== -->
+  <section class="section cp-section" id="competitive">
+    <div class="section-inner">
+      <div class="section-number">05</div>
+      <div class="section-header">
+        <span class="section-label">Competitive Coding</span>
+        <h2 class="section-title">Competitive <em>Programming</em></h2>
+      </div>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line"></div>
+      </div>
+
+      <div class="cp-platforms">
+        <!-- LeetCode -->
+        <a href="https://leetcode.com/u/zSuvLmdODv/" target="_blank" class="cp-card cp-leetcode">
+          <div class="cp-card-header">
+            <div class="cp-logo">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z" fill="#FFA116"/>
+              </svg>
+              <span class="cp-platform-name">LeetCode</span>
+            </div>
+            <span class="cp-rating-badge lc">1,343</span>
+          </div>
+          <div class="cp-stats-row">
+            <div class="cp-donut-wrap">
+              <svg viewBox="0 0 120 120" class="cp-donut">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="10"/>
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#00b8a3" stroke-width="10" stroke-dasharray="102 212" stroke-dashoffset="-1" transform="rotate(-90 60 60)" stroke-linecap="round"/>
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#ffc01e" stroke-width="10" stroke-dasharray="28 286" stroke-dashoffset="-103" transform="rotate(-90 60 60)" stroke-linecap="round"/>
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#ef4743" stroke-width="10" stroke-dasharray="25 289" stroke-dashoffset="-131" transform="rotate(-90 60 60)" stroke-linecap="round"/>
+                <text x="60" y="55" text-anchor="middle" fill="#f5ede0" font-family="var(--font-serif)" font-size="22" font-weight="300">133</text>
+                <text x="60" y="72" text-anchor="middle" fill="rgba(232,220,200,0.5)" font-family="var(--font-sans)" font-size="9" letter-spacing="1">SOLVED</text>
+              </svg>
+            </div>
+            <div class="cp-breakdown">
+              <div class="cp-diff-row">
+                <span class="cp-diff-dot" style="background:#00b8a3"></span>
+                <span class="cp-diff-label">Easy</span>
+                <span class="cp-diff-count">65<span class="cp-diff-total">/938</span></span>
+              </div>
+              <div class="cp-diff-row">
+                <span class="cp-diff-dot" style="background:#ffc01e"></span>
+                <span class="cp-diff-label">Medium</span>
+                <span class="cp-diff-count">36<span class="cp-diff-total">/2045</span></span>
+              </div>
+              <div class="cp-diff-row">
+                <span class="cp-diff-dot" style="background:#ef4743"></span>
+                <span class="cp-diff-label">Hard</span>
+                <span class="cp-diff-count">32<span class="cp-diff-total">/924</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="cp-meta-row">
+            <div class="cp-meta-item">
+              <span class="cp-meta-value">181</span>
+              <span class="cp-meta-label">Submissions</span>
+            </div>
+            <div class="cp-meta-item">
+              <span class="cp-meta-value">66</span>
+              <span class="cp-meta-label">Active Days</span>
+            </div>
+            <div class="cp-meta-item">
+              <span class="cp-meta-value">19</span>
+              <span class="cp-meta-label">Max Streak</span>
+            </div>
+          </div>
+          <div class="cp-languages">
+            <span class="cp-lang-tag">Python3 — 115 solved</span>
+            <span class="cp-lang-tag">C++ — 9 solved</span>
+          </div>
+        </a>
+
+        <!-- Codeforces -->
+        <a href="https://codeforces.com/profile/hemankumar.chandrasekar" target="_blank" class="cp-card cp-codeforces">
+          <div class="cp-card-header">
+            <div class="cp-logo">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="13" width="5" height="9" rx="1" fill="#1A8FFF"/>
+                <rect x="9.5" y="7" width="5" height="15" rx="1" fill="#FF5555"/>
+                <rect x="17" y="2" width="5" height="20" rx="1" fill="#FFCC55"/>
+              </svg>
+              <span class="cp-platform-name">Codeforces</span>
+            </div>
+            <span class="cp-rating-badge cf">Pupil</span>
+          </div>
+          <div class="cp-big-rating">
+            <span class="cp-big-number cf-color">1,210</span>
+            <span class="cp-big-label">Contest Rating</span>
+          </div>
+          <div class="cp-cf-details">
+            <span class="cp-cf-rank">Max Rating: <strong>1,210</strong> (Pupil)</span>
+          </div>
+          <div class="cp-meta-row">
+            <div class="cp-meta-item">
+              <span class="cp-meta-value cf-color">Pupil</span>
+              <span class="cp-meta-label">Current Rank</span>
+            </div>
+            <div class="cp-meta-item">
+              <span class="cp-meta-value">+1981</span>
+              <span class="cp-meta-label">Contribution</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- CodeChef -->
+        <a href="https://www.codechef.com/users/hemankumar" target="_blank" class="cp-card cp-codechef">
+          <div class="cp-card-header">
+            <div class="cp-logo">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M11.257.004C10.477.06 9.763.394 9.264.994c-.398.477-.636 1.058-.814 1.66-.09.3-.15.607-.209.915-.03.145-.054.29-.077.436l-.054.308c-.118.513-.38.96-.754 1.304-.21.193-.457.338-.72.44a3.16 3.16 0 0 1-.618.173c-.206.034-.415.044-.623.054-.323.015-.648.02-.97.065-1.07.15-2.02.76-2.57 1.64a3.11 3.11 0 0 0-.455 1.92c.07.77.39 1.49.93 2.02.33.33.73.59 1.16.76.28.11.57.18.87.22.21.03.42.03.63.03h.27c.21 0 .42.03.63.08.36.09.69.27.97.52.37.33.62.77.72 1.25.07.32.08.65.06.98-.02.28-.06.56-.12.83-.09.4-.21.8-.35 1.18-.28.75-.63 1.47-1.06 2.14-.18.28-.37.55-.57.81-.12.16-.25.32-.38.47a.96.96 0 0 0-.18.28c-.03.08-.04.17-.02.26.03.1.1.19.2.24.13.07.28.09.43.08.23-.02.45-.1.63-.24.56-.43 1.02-.97 1.37-1.58.36-.62.62-1.3.8-2 .04-.13.07-.27.1-.4l.02.06c.14.52.33 1.02.59 1.49.35.63.81 1.19 1.37 1.63.18.14.4.23.63.24.15.01.3-.01.43-.08.1-.05.17-.14.2-.24.02-.09.01-.18-.02-.26a.96.96 0 0 0-.18-.28c-.13-.15-.26-.31-.38-.47-.2-.26-.39-.53-.57-.81-.43-.67-.78-1.39-1.06-2.14-.14-.38-.26-.78-.35-1.18-.06-.27-.1-.55-.12-.83-.02-.33-.01-.66.06-.98.1-.48.35-.92.72-1.25.28-.25.61-.43.97-.52.21-.05.42-.08.63-.08h.27c.21 0 .42 0 .63-.03.3-.04.59-.11.87-.22.43-.17.83-.43 1.16-.76.54-.53.86-1.25.93-2.02a3.11 3.11 0 0 0-.455-1.92c-.55-.88-1.5-1.49-2.57-1.64a5.28 5.28 0 0 0-.97-.065c-.208-.01-.417-.02-.623-.054a3.16 3.16 0 0 1-.618-.173 2.4 2.4 0 0 1-.72-.44c-.374-.344-.636-.791-.754-1.304l-.054-.308c-.023-.146-.047-.291-.077-.436-.059-.308-.119-.615-.209-.915-.178-.602-.416-1.183-.814-1.66A2.592 2.592 0 0 0 11.257.004z" fill="#5B4638"/>
+              </svg>
+              <span class="cp-platform-name">CodeChef</span>
+            </div>
+            <span class="cp-rating-badge cc">3★</span>
+          </div>
+          <div class="cp-big-rating">
+            <span class="cp-big-number cc-color">1,664</span>
+            <span class="cp-big-label">Highest Rating</span>
+          </div>
+          <div class="cp-stars">
+            <span class="cp-star filled">★</span>
+            <span class="cp-star filled">★</span>
+            <span class="cp-star filled">★</span>
+            <span class="cp-star">★</span>
+            <span class="cp-star">★</span>
+            <span class="cp-star">★</span>
+            <span class="cp-star">★</span>
+          </div>
+          <div class="cp-meta-row">
+            <div class="cp-meta-item">
+              <span class="cp-meta-value">10,563</span>
+              <span class="cp-meta-label">Global Rank</span>
+            </div>
+            <div class="cp-meta-item">
+              <span class="cp-meta-value">9,430</span>
+              <span class="cp-meta-label">Country Rank</span>
+            </div>
+            <div class="cp-meta-item">
+              <span class="cp-meta-value">Div 2</span>
+              <span class="cp-meta-label">Division</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE SECTION ==================== -->
+  <section class="section experience" id="experience">
+    <div class="section-inner">
+      <div class="section-number">06</div>
+      <div class="section-header">
+        <span class="section-label">Journey So Far</span>
+        <h2 class="section-title">Experience & <em>Education</em></h2>
+      </div>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line"></div>
+      </div>
+
+      <div class="timeline">
+        <!-- Education -->
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-badge">Education</span>
+            <span class="timeline-date">June 2022 — July 2026</span>
+            <h3 class="timeline-title">BTech in AI & Data Science</h3>
+            <p class="timeline-org">Tagore Engineering College, Chennai</p>
+            <p class="timeline-desc">Currently in 3rd year, pursuing passion in Artificial Intelligence and Data Science with a strong foundation in analytical thinking and technical expertise.</p>
+          </div>
+        </div>
+
+        <!-- Internship 1 -->
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-badge">Internship</span>
+            <span class="timeline-date">2024</span>
+            <h3 class="timeline-title">AI & ML Intern</h3>
+            <p class="timeline-org">NSIC — Technical Services Centre, Chennai</p>
+            <p class="timeline-desc">Underwent internship training on Artificial Intelligence and Machine Learning. Learned about AI models, algorithms, and their practical applications in real-world scenarios.</p>
+          </div>
+        </div>
+
+        <!-- Internship 2 -->
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-badge">Internship</span>
+            <span class="timeline-date">2024</span>
+            <h3 class="timeline-title">Data Science Intern</h3>
+            <p class="timeline-org">Arjun Vision Tech Solutions, Chennai</p>
+            <p class="timeline-desc">Completed implant training on Data Science concepts and techniques. Gained hands-on experience in data analysis and model building.</p>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-badge">Certifications</span>
+            <span class="timeline-date">2024</span>
+            <h3 class="timeline-title">Professional Certifications</h3>
+            <p class="timeline-org">Udemy & LinkedIn Learning</p>
+            <div class="cert-list">
+              <div class="cert-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <span>Python Programming Mastery 2024 — Udemy</span>
+              </div>
+              <div class="cert-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <span>AWS Certified Cloud Practitioner (CLF-C02) Cert Prep — LinkedIn Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section class="section contact" id="contact">
+    <div class="contact-bg-mesh"></div>
+    <div class="section-inner">
+      <div class="section-number">07</div>
+      <div class="section-header">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's <em>Connect</em></h2>
+      </div>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">Have a project in mind, or want to collaborate? Let's turn complex problems into smart, data-powered solutions together.</p>
+          <div class="contact-details">
+            <a href="mailto:hemankumar.chandrasekar@gmail.com" class="contact-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="M22 4L12 13 2 4"/>
+              </svg>
+              <span>hemankumar.chandrasekar@gmail.com</span>
+            </a>
+            <a href="tel:+919444969550" class="contact-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+              </svg>
+              <span>+91 9444969550</span>
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/hemankumar-c-264b0429b" target="_blank" class="social-link" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <a href="https://github.com/Hemankumar2501" target="_blank" class="social-link" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="formName" name="name" required autocomplete="off">
+              <label for="formName">Your Name</label>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <input type="email" id="formEmail" name="email" required autocomplete="off">
+              <label for="formEmail">Your Email</label>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <textarea id="formMessage" name="message" rows="4" required></textarea>
+              <label for="formMessage">Your Message</label>
+              <div class="form-line"></div>
+            </div>
+            <button type="submit" class="submit-btn" id="submitBtn">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-line"></div>
+      <div class="footer-content">
+        <span class="footer-name">Hemankumar C</span>
+        <span class="footer-year">© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
